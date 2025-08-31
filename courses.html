@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - College Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+             <div class="nav-container">
+              <div class="nav-logo">
+                    <img src="https://media.istockphoto.com/id/1475335566/vector/university-logo-design-vector.jpg?s=612x612&w=0&k=20&c=38yhifr8INb_gaS4C7WJ783XhJoK4YnnInwsmskH1ww=" alt="College Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="courses.html" class="nav-link active">Courses</a></li>
+                    <li class="nav-item"><a href="admissions.html" class="nav-link">Admissions</a></li>
+                    <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-controls">
+                    <button class="theme-toggle" id="themeToggle">🌙</button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Courses</h1>
+            <p>Explore our comprehensive range of academic programs</p>
+        </div>
+    </section>
+
+    <!-- Course Filters -->
+    <section class="course-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="undergraduate">Undergraduate</button>
+                <button class="filter-btn" data-filter="postgraduate">Postgraduate</button>
+                <button class="filter-btn" data-filter="diploma">Diploma</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-grid">
+                <!-- Undergraduate Courses -->
+                <div class="course-card" data-category="undergraduate">
+                    <div class="course-image">
+                        <img src="https://www.bartenbach.com/wp-content/uploads/2023/04/ICampus_Muenchen_Bartenbach_Fotos-by-Bartenbach-10-1024x683.jpg" alt="Engineering">
+                        <div class="course-badge">Bachelor's</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="course-duration">Duration: 4 Years</p>
+                        <p class="course-description">Comprehensive Engineering Program
+
+This program offers an extensive and interdisciplinary approach to engineering education, encompassing the core fields of mechanical, electrical, civil, and computer engineering. It provides students with a solid foundation in engineering principles while promoting practical problem-solving, innovation, and design thinking.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $15,000/year</span>
+                            <span class="course-seats">Seats: 120</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="undergraduate">
+                    <div class="course-image">
+                        <img src="https://www.edmap.et/wp-content/uploads/2022/11/cs.jpg" alt="Computer Science">
+                        <div class="course-badge">Bachelor's</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Bachelor of Computer Science</h3>
+                        <p class="course-duration">Duration: 4 Years</p>
+                        <p class="course-description">Modern computer science program focusing on programming, algorithms, AI, and software development.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $16,000/year</span>
+                            <span class="course-seats">Seats: 80</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="undergraduate">
+                    <div class="course-image">
+                        <img src="https://designlight.uk/wp-content/uploads/2024/03/FOTO-6-JAPET_XL_Czarny_4K.jpg" alt="Business">
+                        <div class="course-badge">Bachelor's</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Bachelor of Business Administration</h3>
+                        <p class="course-duration">Duration: 3 Years</p>
+                        <p class="course-description">Comprehensive business program covering management, marketing, finance, and entrepreneurship.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $12,000/year</span>
+                            <span class="course-seats">Seats: 100</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postgraduate Courses -->
+                <div class="course-card" data-category="postgraduate">
+                    <div class="course-image">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/006/966/202/small/doctor-team-meeting-and-analysis-diagnose-checking-brain-testing-result-with-modern-virtual-screen-interface-on-laptop-with-stethoscope-in-hand-medical-technology-network-connection-concept-photo.jpg" alt="MBA">
+                        <div class="course-badge">Master's</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Master of Business Administration</h3>
+                        <p class="course-duration">Duration: 2 Years</p>
+                        <p class="course-description">Advanced business program for leadership development and strategic management skills.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $20,000/year</span>
+                            <span class="course-seats">Seats: 60</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="postgraduate">
+                    <div class="course-image">
+                        <img src="https://img.franchising.com/art/articles/3979_plate.jpg" alt="M.Tech">
+                        <div class="course-badge">Master's</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Master of Technology</h3>
+                        <p class="course-duration">Duration: 2 Years</p>
+                        <p class="course-description">Advanced engineering program with specialization in various technical fields and research.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $18,000/year</span>
+                            <span class="course-seats">Seats: 40</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diploma Courses -->
+                <div class="course-card" data-category="diploma">
+                    <div class="course-image">
+                        <img src="https://www.ntc.edu/sites/default/files/styles/16_9_1600x900/public/2021-06/digital-marketing-header.jpg?itok=QWK6y68o" alt="Diploma">
+                        <div class="course-badge">Diploma</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Diploma in Computer Applications</h3>
+                        <p class="course-duration">Duration: 1 Year</p>
+                        <p class="course-description">Practical computer skills program covering office applications, web development, and basic programming.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $5,000/year</span>
+                            <span class="course-seats">Seats: 50</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="diploma">
+                    <div class="course-image">
+                        <img src="https://imageio.forbes.com/specials-images/imageserve/980428134/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds" alt="Digital Marketing">
+                        <div class="course-badge">Diploma</div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Diploma in Digital Marketing</h3>
+                        <p class="course-duration">Duration: 6 Months</p>
+                        <p class="course-description">Comprehensive digital marketing program covering SEO, social media, and online advertising.</p>
+                        <div class="course-details">
+                            <span class="course-fee">Fee: $3,000</span>
+                            <span class="course-seats">Seats: 30</span>
+                        </div>
+                        <div class="course-actions">
+                            <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                            <button class="btn btn-outline">Download Brochure</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 College Street, City, State 12345</p>
+                    <p>📞 </p>
+                    <p>✉️ </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mihrete collage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="helpers.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
